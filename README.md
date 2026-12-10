@@ -112,7 +112,7 @@ This project is developed for educational and machine learning demonstration pur
 
 ## 👨‍💻 Author
 
-**Tirth M. Gojariya**
+**Suchi Vadgama**
 
 M.Tech – Computer Science and Engineering
 
